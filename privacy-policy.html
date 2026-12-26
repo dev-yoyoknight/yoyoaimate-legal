@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Yoyo AIMate / YoAI伴侣</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #191c24;
+      --muted: #5a6270;
+      --border: #e6e8f0;
+      --accent-start: #4f38d6;
+      --accent-end: #b165e2;
+      --accent: #6844da;
+      --pill-bg: #f0ecff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11141a;
+        --card: #1b2028;
+        --text: #eceff4;
+        --muted: #9aa3b2;
+        --border: #2c323d;
+        --accent: #9f7aea;
+        --pill-bg: #26203a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--accent-start), var(--accent-end));
+      color: #ffffff;
+      padding: 40px 20px 32px;
+    }
+    .hero-inner, main {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.5px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 700;
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      font-size: 13px;
+      opacity: 0.9;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.18);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: #ffffff;
+      color: #4f38d6;
+    }
+    main {
+      padding: 24px 16px 56px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--text);
+    }
+    p {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul {
+      margin: 0 0 10px;
+      padding-left: 20px;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .meta-item {
+      background: var(--pill-bg);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+    }
+    .meta-item span {
+      display: block;
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-top">
+        <div class="brand">
+          <div class="badge">Yo</div>
+          <div>
+            <h1 id="page-title">Privacy Policy</h1>
+            <div class="subtitle" id="page-subtitle">Yoyo AIMate (YoAI伴侣) · Package: com.yoyoaimate.app · Last Updated: 2026-12-26</div>
+          </div>
+        </div>
+        <div class="lang-switch" role="tablist" aria-label="Language switch">
+          <button id="btn-en" type="button" class="active" onclick="setLang('en')">English</button>
+          <button id="btn-zh" type="button" onclick="setLang('zh')">简体中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ENGLISH VERSION -->
+    <div id="content-en">
+      <section class="card">
+        <h2>1. Overview & Developer Information</h2>
+        <p>
+          <strong>Yoyo AIMate</strong> (Chinese name: <strong>YoAI伴侣</strong>, Android package <code>com.yoyoaimate.app</code>) is a local-first AI companion and chat client developed by independent developer <strong>YoyoKnight</strong>.
+        </p>
+        <p>
+          We respect your privacy. The app does <strong>not</strong> require user registration, does <strong>not</strong> include advertising or third-party analytics SDKs, and does <strong>not</strong> operate a developer cloud server to store or relay your chats, characters, or API keys.
+        </p>
+        <div class="meta-grid">
+          <div class="meta-item"><span>Developer</span><strong>YoyoKnight</strong></div>
+          <div class="meta-item"><span>Application ID</span><strong>com.yoyoaimate.app</strong></div>
+          <div class="meta-item"><span>Contact Email</span><strong><a href="mailto:dev.yoyo2001@gmail.com">dev.yoyo2001@gmail.com</a></strong></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>All personal app data is stored locally inside Android's private app storage directory (with system auto-backup disabled) and remains under your direct control:</p>
+        <ul>
+          <li><strong>Characters & Conversations</strong>: Character profiles, avatars, chat history, imported character cards, memories, commitments, diaries, chat wallpapers, custom stickers, and chat style preferences.</li>
+          <li><strong>Encrypted API Credentials</strong>: Any third-party HTTPS API URLs, model names, and API keys you enter are encrypted on-device using <strong>Android Keystore (AES-GCM)</strong>. Keys are never written to app logs or exported in backups.</li>
+          <li><strong>Local AI Safety Reports</strong>: In-app AI content safety reports and hidden-reply markers are stored locally on your device. Clearing or deleting a character permanently deletes that character's associated local safety reports and hidden markers.</li>
+          <li><strong>Optional Relay Portal Bookmarks</strong>: If you use the built-in HTTPS Relay Console, only site names, HTTPS entry URLs, and desktop-view preferences are saved locally; passwords and API keys are never stored in bookmark files.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Direct Connections to User-Configured Third-Party APIs</h2>
+        <p>
+          Yoyo AIMate is a <strong>Bring-Your-Own-Key (BYOK)</strong> client. When you actively configure a third-party HTTPS endpoint and send a message, request a model list, generate an image, synthesize voice, or enable optional automatic memory/diary/proactive features:
+        </p>
+        <ul>
+          <li>Your device connects <strong>directly over HTTPS</strong> to the third-party service provider you configured. The developer does not intercept, inspect, log, or store these requests or responses.</li>
+          <li>Depending on the action you initiate, the request may include your configured API key, model name, character prompt, conversation context, selected original photo (which may contain EXIF metadata such as timestamp or location), or voice synthesis text.</li>
+          <li>Third-party providers process your data under their own privacy policies and terms, and any API usage costs are billed directly by your chosen provider. Please only configure HTTPS providers you trust.</li>
+          <li>If you optionally download the offline speech-recognition model (Sherpa-ONNX), model files are downloaded directly to your device and verified by SHA-256 checksum; microphone audio is processed strictly in local memory and never uploaded to the developer.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Device Permissions</h2>
+        <ul>
+          <li><strong>Internet (<code>INTERNET</code>)</strong>: Required to connect directly to the third-party HTTPS AI endpoints you configure, open user-added HTTPS relay portals, or download the optional offline speech model.</li>
+          <li><strong>Microphone (<code>RECORD_AUDIO</code>, optional)</strong>: Requested only when you actively use on-device offline speech-to-text input or foreground voice calls. Audio is processed locally in memory for speech recognition and is never uploaded to developer servers.</li>
+          <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, optional)</strong>: Requested only when you explicitly enable proactive character messages on Android 13+.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. AI-Generated Content & In-App Reporting</h2>
+        <p>
+          Text replies, generated images, diaries, and synthesized voice messages are produced by third-party AI models chosen by you and may occasionally be inaccurate, unexpected, or inappropriate.
+        </p>
+        <ul>
+          <li>You can long-press any AI chat reply or tap <strong>Report</strong> on any generated image inside the app to flag inappropriate AI output, hide the reply immediately, or confirm deletion of a generated image.</li>
+          <li>In <strong>Me → Settings → AI Content Safety Reports</strong>, you may preview a redacted summary (which excludes private chat text, notes, and API keys by default) and optionally send feedback to <a href="mailto:dev.yoyo2001@gmail.com">dev.yoyo2001@gmail.com</a> via your own email app. The app never uploads reports silently in the background.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Data Retention, Export & Deletion</h2>
+        <ul>
+          <li><strong>Full Local Control</strong>: Because the developer does not store your data on any server, you have complete control over retention and deletion directly on your device.</li>
+          <li><strong>Deletion Options</strong>: You can clear a character's conversation data (including associated safety report snippets), delete a character completely, clear all API credentials, clear local safety reports, or uninstall the app to remove all local app data permanently.</li>
+          <li><strong>Backups & Exports</strong>: Optional ZIP backups and TXT/JSON chat exports are saved only to locations you choose via Android's system file picker. Backups never include API keys, passwords, or web session cookies.</li>
+          <li>Note that deleting local data does not erase data already transmitted to third-party AI providers or files you previously exported externally.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>7. Children's Privacy</h2>
+        <p>
+          Yoyo AIMate is intended for general teen/adult audiences and is <strong>not directed at children under 13</strong> (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Changes & Contact Us</h2>
+        <p>
+          If we add cloud services, accounts, or new data flows in future versions, we will update this Privacy Policy and notify you clearly inside the app before any change takes effect.
+        </p>
+        <p>
+          Questions or privacy requests? Contact developer <strong>YoyoKnight</strong> at <a href="mailto:dev.yoyo2001@gmail.com">dev.yoyo2001@gmail.com</a>.
+        </p>
+      </section>
+    </div>
+
+    <!-- CHINESE VERSION -->
+    <div id="content-zh" class="hidden">
+      <section class="card">
+        <h2>一、概述与开发者信息</h2>
+        <p>
+          <strong>YoAI伴侣</strong>（英文名：<strong>Yoyo AIMate</strong>，Android 包名 <code>com.yoyoaimate.app</code>）是由独立开发者 <strong>YoyoKnight</strong> 开发的本机优先 AI 陪伴与对话客户端。
+        </p>
+        <p>
+          我们高度重视你的隐私。本应用<strong>无需注册账号</strong>、<strong>不集成任何第三方广告或商业埋点统计 SDK</strong>，也<strong>不架设开发者云端服务器</strong>来收集、存储或中转你的聊天记录、角色设定或 API 密钥。
+        </p>
+        <div class="meta-grid">
+          <div class="meta-item"><span>开发者</span><strong>YoyoKnight</strong></div>
+          <div class="meta-item"><span>应用包名</span><strong>com.yoyoaimate.app</strong></div>
+          <div class="meta-item"><span>联系邮箱</span><strong><a href="mailto:dev.yoyo2001@gmail.com">dev.yoyo2001@gmail.com</a></strong></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>二、保存在你手机本机的数据</h2>
+        <p>本应用的核心数据全部保存在你的 Android 设备私有目录中（已关闭系统自动云备份），完全由你本人掌控：</p>
+        <ul>
+          <li><strong>角色与互动数据</strong>：角色档案、头像、聊天记录、导入的角色卡、事件记忆、约定账本、角色日记、聊天壁纸、自定义表情包及聊天风格偏好。</li>
+          <li><strong>加密 API 凭据</strong>：你自行填写的第三方 HTTPS 接口地址、模型名称与密钥均通过 <strong>Android Keystore（AES-GCM）</strong> 加密存储在本机，绝不写入日志，也不会包含在任何导出或备份包中。</li>
+          <li><strong>本机 AI 内容安全反馈记录</strong>：你在应用内提交的不当 AI 内容标记和隐藏记录保存在本机私有目录；清空或删除对应角色时，该角色关联的反馈摘录与隐藏标记会同步彻底删除。</li>
+          <li><strong>可选中转站书签</strong>：若使用内置 HTTPS 中转站控制台，本机仅保存你自填的站点名称、HTTPS 入口地址和桌面版视图偏好，绝不保存账号密码或 API 令牌；访问充值/钱包/支付页时会提示跳转系统默认浏览器。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>三、直连你自行配置的第三方 HTTPS 接口</h2>
+        <p>
+          本应用采用<strong>用户自填接口（BYOK）</strong>模式。当你主动配置第三方 HTTPS 模型接口并发送消息、获取模型列表、生成图片、合成语音或开启自动记忆/日记/主动消息功能时：
+        </p>
+        <ul>
+          <li>你的手机会<strong>直接通过 HTTPS</strong> 连接你配置的目标服务商，开发者服务器不经过、不拦截、不留存任何请求与回复内容。</li>
+          <li>根据你触发的具体功能，请求可能包含你填写的密钥、模型名称、角色提示词、对话与记忆上下文、所选聊天原图（原图可能包含拍摄时间或地理位置等 EXIF 元数据）或待合成语音的文字。</li>
+          <li>第三方服务商按其各自的隐私政策处理上述数据，相关接口费用由你选择的服务商收取。请仅配置和使用你信任的 HTTPS 服务商。</li>
+          <li>若你主动下载离线语音识别模型（Sherpa-ONNX），模型文件会直接下载至本机并做 SHA-256 校验；离线语音识别的麦克风音频仅在本机内存中处理，不会上传给开发者。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>四、设备权限说明</h2>
+        <ul>
+          <li><strong>网络访问（<code>INTERNET</code>）</strong>：用于直连你自行配置的第三方 HTTPS 模型接口、打开自填 HTTPS 中转站或按需下载离线语音识别模型。</li>
+          <li><strong>麦克风（<code>RECORD_AUDIO</code>，可选）</strong>：仅在你主动点击本机离线语音输入或发起语音通话时申请，音频仅在内存中做本机识别，不上传开发者服务器。</li>
+          <li><strong>通知权限（<code>POST_NOTIFICATIONS</code>，可选）</strong>：仅在 Android 13 及以上系统且你主动开启角色主动消息时申请。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>五、AI 生成内容提示与举报机制</h2>
+        <p>
+          角色回复文字、生成图片、日记与语音均由你配置的第三方 AI 模型生成，可能出现不准确、虚构或令人不适的内容。
+        </p>
+        <ul>
+          <li>你可以随时在聊天中长按任意 AI 回复，或在生图记录中点击<strong>「举报」</strong>，选择原因后可立即在本机记录并隐藏该条不当回复，或经二次确认后删除生图记录。</li>
+          <li>在<strong>「我的 → 设置 → AI 内容安全反馈记录」</strong>中，你可以随时查看记录、预览默认不含聊天原文/备注/密钥的脱敏摘要，并可手动选择通过手机邮件客户端发送至 <a href="mailto:dev.yoyo2001@gmail.com">dev.yoyo2001@gmail.com</a>。本应用绝不会在后台静默上传举报内容。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>六、数据留存、导出与删除</h2>
+        <ul>
+          <li><strong>完全本机自主删除</strong>：由于开发者不存储你的个人数据，你可以随时在应用内清空单个角色的相处数据（含关联反馈摘录）、彻底删除角色、清除 API 配置、清空安全反馈记录，或直接卸载应用以彻底移除本机所有数据。</li>
+          <li><strong>导出与备份边界</strong>：完整角色 ZIP 备份与 TXT/JSON 聊天导出仅写入你通过系统文件选择器指定的位置；备份包不包含 API 密钥、密码、费用授权或网页登录态。</li>
+          <li>请注意：删除本机数据不会清除此前已发送给第三方模型服务商的数据，或你已导出到外部存储/云盘的副本。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>七、未成年人保护</h2>
+        <p>
+          本应用面向具备相应行为能力的用户群体，<strong>不面向 13 周岁以下儿童</strong>（或你所在司法管辖区规定的法定数字同意年龄以下未成年人），我们不会有意收集儿童个人信息。
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>八、政策更新与联系我们</h2>
+        <p>
+          若未来版本新增云同步、账号体系或改变数据流向，我们会在生效前更新本隐私政策并在应用内向你清晰说明。
+        </p>
+        <p>
+          如有任何隐私咨询或问题反馈，请联系开发者 <strong>YoyoKnight</strong>：<a href="mailto:dev.yoyo2001@gmail.com">dev.yoyo2001@gmail.com</a>。
+        </p>
+      </section>
+    </div>
+
+    <footer>
+      &copy; 2026 YoyoKnight · Yoyo AIMate / YoAI伴侣
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isZh = lang === 'zh';
+      document.getElementById('content-en').classList.toggle('hidden', isZh);
+      document.getElementById('content-zh').classList.toggle('hidden', !isZh);
+      document.getElementById('btn-en').classList.toggle('active', !isZh);
+      document.getElementById('btn-zh').classList.toggle('active', isZh);
+      document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+      document.getElementById('page-title').textContent = isZh ? '隐私政策' : 'Privacy Policy';
+      document.getElementById('page-subtitle').textContent = isZh
+        ? 'YoAI伴侣（Yoyo AIMate）· 包名：com.yoyoaimate.app · 更新日期：2026-12-26'
+        : 'Yoyo AIMate (YoAI伴侣) · Package: com.yoyoaimate.app · Last Updated: 2026-12-26';
+    }
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var q = (params.get('lang') || '').toLowerCase();
+      if (q === 'zh' || q === 'zh-cn') { setLang('zh'); return; }
+      if (q === 'en') { setLang('en'); return; }
+      var navLang = (navigator.language || '').toLowerCase();
+      setLang(navLang.startsWith('zh') ? 'zh' : 'en');
+    })();
+  </script>
+</body>
+</html>
